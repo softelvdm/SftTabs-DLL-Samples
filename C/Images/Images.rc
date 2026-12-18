@@ -1,0 +1,199 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "windows.h"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "#define APSTUDIO_HIDDEN_SYMBOLS\r\n"
+    "#include ""windows.h""\r\n"
+    "#undef APSTUDIO_HIDDEN_SYMBOLS\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG1 DIALOG DISCARDABLE  8, 65503, 391, 283
+STYLE DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION |
+    WS_SYSMENU
+CAPTION "Softel vdm, Inc. - Images Sample"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "This sample demonstrates images and techniques how they are added to the tab control.",
+                    IDC_STATIC,7,4,376,11
+    CONTROL         "",IDC_TAB,"SftTabsControl70",WS_CLIPCHILDREN | WS_GROUP |
+                    WS_TABSTOP,7,19,375,242
+    PUSHBUTTON      "&Back",IDC_BACK,202,266,40,13
+    PUSHBUTTON      "&Next",IDC_NEXT,248,266,40,13
+    PUSHBUTTON      "Close",IDCANCEL,332,266,50,13
+END
+
+IDD_PAGE3 DIALOG DISCARDABLE  0, 0, 544, 257
+STYLE DS_FIXEDSYS | WS_CHILD | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "Of course, all images are also available with other tab styles.",
+                    IDC_STATIC,23,10,241,17
+    LTEXT           "Click on the button below to switch to another tab style (and back).",
+                    IDC_STATIC,23,32,241,17
+    PUSHBUTTON      "Switch Tab Style",IDC_SWITCHTAB,93,76,101,19
+END
+
+IDD_PAGE2 DIALOG DISCARDABLE  0, 0, 442, 206
+STYLE DS_FIXEDSYS | WS_CHILD | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Page used for More Images"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "Click one of the buttons below to select a tab picture.",
+                    IDC_STATIC,23,10,241,17
+    PUSHBUTTON      "Checkbox",IDC_IMG_CHECKBOX,23,33,52,17
+    LTEXT           "Once the checkbox is shown in the tab above, you can click on the checkbox and change its state, without switching tabs.",
+                    IDC_STATIC,87,33,208,19
+    PUSHBUTTON      "Color Sample",IDC_IMG_COLORSAMPLE,23,57,52,17
+    LTEXT           "A simple color sample as tab graphic. Of course you can change the color and border in your application.",
+                    IDC_STATIC,87,57,208,20
+    PUSHBUTTON      "ImageList",IDC_IMG_IMAGELIST,23,81,52,17
+    LTEXT           "An image from an ImageList control.",IDC_STATIC,87,85,
+                    208,14
+    PUSHBUTTON      "Icon",IDC_IMG_ICON,23,105,52,17
+    LTEXT           "A simple icon.",IDC_STATIC,88,109,208,14
+    PUSHBUTTON      "Bitmap",IDC_IMG_BITMAP,23,129,52,17
+    LTEXT           "A bitmap (with Bitmap Transparency)",IDC_STATIC,87,133,
+                    208,14
+    PUSHBUTTON      "Clear",IDC_IMG_CLEAR,23,153,52,17
+    LTEXT           "Clear the current tab picture.",IDC_STATIC,87,156,208,
+                    14
+END
+
+IDD_PAGE1 DIALOG DISCARDABLE  0, 0, 310, 155
+STYLE DS_FIXEDSYS | WS_CHILD | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Page used for GDI+ Images tab"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    PUSHBUTTON      "Load...",IDC_GDI_LOAD,23,33,52,17
+    LTEXT           "Load another image and assign it to the current tab.",
+                    IDC_STATIC,87,37,208,11
+    PUSHBUTTON      "Load...",IDC_GDI_LOAD_HOT,23,57,52,17
+    LTEXT           "Load the image used when the tab is hot (the mouse cursor is over the tab.",
+                    IDC_STATIC,87,57,208,20
+    PUSHBUTTON      "Load...",IDC_GDI_LOAD_DISABLED,23,81,52,17
+    LTEXT           "Load the image used when the tab is disabled.",
+                    IDC_STATIC,87,85,208,14
+    CONTROL         "This tab is disabled.",IDC_TAB1_DISABLED,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,23,104,215,14
+    LTEXT           "The tab images should be the same size.",IDC_STATIC,23,
+                    127,221,22
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+1                       ICON    DISCARDABLE     "RES/App.ico"
+IDI_ICON                ICON    DISCARDABLE     "RES/Images.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE
+BEGIN
+    IDD_DIALOG1, DIALOG
+    BEGIN
+        RIGHTMARGIN, 385
+        BOTTOMMARGIN, 277
+    END
+
+    IDD_PAGE3, DIALOG
+    BEGIN
+        RIGHTMARGIN, 267
+        BOTTOMMARGIN, 247
+    END
+
+    IDD_PAGE2, DIALOG
+    BEGIN
+        RIGHTMARGIN, 273
+        BOTTOMMARGIN, 201
+    END
+
+    IDD_PAGE1, DIALOG
+    BEGIN
+        RIGHTMARGIN, 273
+        BOTTOMMARGIN, 148
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// PNG
+//
+
+IDR_IMAGE               PNG     DISCARDABLE     "res\\image2.bin"
+IDR_DOWN                PNG     DISCARDABLE     "res\\arrowdown.bin"
+IDR_LEFT                PNG     DISCARDABLE     "res\\arrowleft.bin"
+IDR_RIGHT               PNG     DISCARDABLE     "res\\arrowright.bin"
+IDR_UP                  PNG     DISCARDABLE     "res\\arrowup.bin"
+IDR_IMAGE_HOT           PNG     DISCARDABLE     "res\\imagehot.bin"
+IDR_IMAGE_DISABLED      PNG     DISCARDABLE     "res\\imagedisabled.bin"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_TOOLBAR             BITMAP  DISCARDABLE     "Res\\Toolbar.bmp"
+IDB_SMILE               BITMAP  DISCARDABLE     "RES\\Smile1.bmp"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+

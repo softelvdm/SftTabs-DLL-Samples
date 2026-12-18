@@ -1,0 +1,45 @@
+[SFTTABS_CONTROL]
+SFTTABS=V6.5
+nTabs=6
+fScrollable=1
+cxSample=132
+cySample=106
+fToolTips=1
+fWin16=0
+style=21
+TabsID="IDC_P6_TAB2"
+TabsCPP="m_Tab2"
+buttonStyle=5
+fFlyby=1
+nRowTabs=4
+fFixed=1
+fButtonFullSize=1
+fBoldFont=1
+fAllowThemes=1
+fUseExactRegion=1
+strOutside=""
+strInside=""
+
+[Tab0]
+Label="&A"
+Tip="ToolTip for tab number 1"
+
+[Tab1]
+Label="&B"
+Tip="ToolTip for tab number 2"
+
+[Tab2]
+Label="&C"
+Tip="ToolTip for tab number 3"
+
+[Tab3]
+Label="&D"
+Tip="ToolTip for tab number 4"
+
+[Tab4]
+Label="&E"
+Tip="ToolTip for tab number 5"
+
+[Tab5]
+Label="&F"
+Tip="ToolTip for tab number 6"

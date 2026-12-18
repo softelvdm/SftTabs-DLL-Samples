@@ -1,0 +1,76 @@
+[SFTTABS_CONTROL]
+SFTTABS=V6.5
+nTabs=3
+fClientArea=0
+fScrollable=1
+fBoldFont=1
+cxSample=190
+cySample=23
+style=60
+fWin16=0
+fToolTips=1
+fTabbedDialog=0
+SheetClass="CYourSheet"
+SheetBaseClass="CWnd"
+PageClass="CYourPage"
+PageBaseClass="CWnd"
+buttonStyle=5
+fFlyby=1
+fButtonFullSize=1
+strOutside=""
+strInside=""
+fDialogResource=0
+lfHeight=-15
+fScrollOnLeft=1
+rowIndent=0
+szLeftToolTip=Scroll Left
+szRightToolTip=Scroll Right
+fReorder=1
+
+[Tab0]
+Label="&Listbox"
+colorFgSel=0
+Tip="A standard listbox is attached to this tab"
+colorBg=14854529
+colorFg=0
+colorBgSel=14854529
+colorFlybyFg=16711680
+colorBgStart=16706782
+colorBgEnd=14854529
+colorBgSelStart=16706782
+colorBgSelEnd=14854529
+colorClientArea=14854529
+colorClientAreaStart=14854529
+colorClientAreaEnd=16706782
+
+[Tab1]
+Label="&Edit Control"
+colorFgSel=0
+Tip="A standard edit control is attached to this tab"
+colorBg=14854529
+colorFg=0
+colorBgSel=14854529
+colorFlybyFg=16711680
+colorBgStart=16706782
+colorBgEnd=14854529
+colorBgSelStart=16706782
+colorBgSelEnd=14854529
+colorClientArea=14854529
+colorClientAreaStart=14854529
+colorClientAreaEnd=16706782
+
+[Tab2]
+Label="&Dialog"
+colorFgSel=0
+Tip="A dialog is attached to this tab"
+colorBg=14854529
+colorFg=0
+colorBgSel=14854529
+colorFlybyFg=16711680
+colorBgStart=16706782
+colorBgEnd=14854529
+colorBgSelStart=16706782
+colorBgSelEnd=14854529
+colorClientArea=14854529
+colorClientAreaStart=14854529
+colorClientAreaEnd=16706782

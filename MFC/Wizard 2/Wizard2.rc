@@ -1,0 +1,207 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\Wizard2.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WIZARD_DIALOG DIALOG DISCARDABLE  0, 0, 315, 210
+STYLE DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION |
+    WS_SYSMENU
+CAPTION "Wizard Sample"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    PUSHBUTTON      "&Next >",IDC_NEXT,201,190,40,13
+    DEFPUSHBUTTON   "&Finish",IDOK,268,190,40,13
+    CONTROL         132,IDC_FRAME,"Static",SS_BITMAP | SS_CENTERIMAGE,7,7,76,
+                    178
+    CONTROL         "",IDC_TAB,"SftTabsControl70",WS_CLIPCHILDREN | WS_GROUP |
+                    WS_TABSTOP,88,7,220,178
+    PUSHBUTTON      "Cancel",IDCANCEL,105,190,40,13
+    PUSHBUTTON      "< &Previous",IDC_PREVIOUS,161,190,40,13
+END
+
+IDD_PAGE1 DIALOG DISCARDABLE  0, 0, 214, 134
+STYLE DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "This is the first page of this Wizard dialog.  Before you can continue, you must select the checkbox below to enable the Next button.",
+                    IDC_STATIC,7,7,200,23
+    CONTROL         "Enable this option to continue using the Next button below",
+                    IDC_PAGE1_CHECK,"Button",BS_AUTOCHECKBOX | BS_TOP |
+                    WS_TABSTOP,7,50,200,25
+    LTEXT           "As you move from page to page, the picture on the left changes.  This is accomplished using an array of image controls supplied with the form.",
+                    IDC_STATIC,7,81,200,34
+END
+
+IDD_PAGE2 DIALOG DISCARDABLE  0, 0, 215, 134
+STYLE DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "This is the second page of this Wizard dialog.  Before you can continue, you must select the checkbox below. ",
+                    IDC_STATIC,7,7,201,24
+    LTEXT           "Unlike the previous page, the Next button is already enabled, showing how an application can use different behavior of the Next button under application control.",
+                    IDC_STATIC,7,34,201,32
+    CONTROL         "Enable this option to continue using the Next button below",
+                    IDC_PAGE2_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,
+                    77,201,10
+END
+
+IDD_PAGE3 DIALOG DISCARDABLE  0, 0, 214, 134
+STYLE DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "This is the third page of this Wizard dialog.",
+                    IDC_STATIC,5,7,202,15
+    PUSHBUTTON      "Some &Action",IDC_PAGE3_ACTION,5,49,49,17
+    LTEXT           "This button demonstrates how Alt-A produces a result only while this page is active.  If you go to another page (using the Next or Previous buttons), Alt-A has no effect.",
+                    IDC_STATIC,62,46,145,43
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE
+BEGIN
+    IDD_WIZARD_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 308
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 203
+    END
+
+    IDD_PAGE1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 207
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 127
+    END
+
+    IDD_PAGE2, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 208
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 127
+    END
+
+    IDD_PAGE3, DIALOG
+    BEGIN
+        LEFTMARGIN, 5
+        RIGHTMARGIN, 207
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 127
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP2             BITMAP  DISCARDABLE     "res\\treewiz.bmp"
+IDB_BITMAP1             BITMAP  DISCARDABLE     "res\\treewizx.bmp"
+IDB_BITMAP3             BITMAP  DISCARDABLE     "res\\Wizard.bmp"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "afxres.rc"         // Standard components
+#endif
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,64 @@
+[SFTTABS_CONTROL]
+SFTTABS=V6.5
+nTabs=6
+cxSample=178
+cySample=120
+nRows=2
+fFillComplete=1
+style=21
+fBoldFont=1
+fToolTips=1
+fWin16=0
+buttonStyle=2
+fFlyby=1
+fAllowThemes=1
+fUseExactRegion=1
+strOutside=""
+strInside=""
+
+[Tab0]
+Label="The First One"
+colorFg=16711680
+colorFgSel=16711680
+location=7
+type=2
+Bitmap=1
+Tip="Demonstrates tabbing into and out of the tab page"
+TabPicture=1
+
+[Tab1]
+Label="&Second"
+colorFg=255
+colorFgSel=255
+location=8
+type=1
+Tip="Demonstrates how an application can prevent tab switching"
+TabPicture=3
+
+[Tab2]
+Label="&Third"
+colorFg=32896
+colorFgSel=32896
+Tip="This page is reset everytime you switch to it"
+TabPicture=3
+
+[Tab3]
+Label="F&ourth"
+colorFg=16776960
+colorFgSel=16776960
+Tip="A page with private OK, Cancel, Next and Previous page buttons"
+TabPicture=3
+
+[Tab4]
+Label="F&ifth"
+colorFg=8388608
+colorFgSel=8388608
+Tip="A page that has not yet been implemented"
+TabPicture=3
+
+[Tab5]
+Label="Si&xth"
+colorFg=128
+colorFgSel=128
+Tip="A page with nested tab controls and pages"
+TabPicture=3

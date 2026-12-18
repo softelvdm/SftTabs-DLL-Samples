@@ -1,0 +1,27 @@
+[SFTTABS_CONTROL]
+SFTTABS=V6.5
+nTabs=2
+style=21
+fToolTips=1
+buttonStyle=2
+fEllipse=1
+fFlyby=1
+fUseClientAreaColor=1
+strOutside=""
+strInside=""
+fWin16=0
+cxSample=132
+cySample=126
+leftMargin=15
+rightMargin=10
+fOwnerDraw=1
+fAllowThemes=1
+fUseExactRegion=1
+[Tab0]
+Label="&Background"
+Tip="About Background Bitmaps..."
+[Tab1]
+Label="&Ownerdraw"
+Tip="About Owner-Draw Tabs..."
+[Tab2]
+Label="T&hree"

@@ -1,0 +1,265 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\r\n"
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\Wizard1.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WIZARD_DIALOG DIALOG DISCARDABLE  0, 0, 281, 210
+STYLE DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION |
+    WS_SYSMENU
+CAPTION "Wizard Sample"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    PUSHBUTTON      "&Next >",IDC_NEXT,183,190,40,13
+    PUSHBUTTON      "Cancel",IDCANCEL,233,190,40,13
+    CONTROL         "",IDC_TAB,"SftTabsControl70",WS_CLIPCHILDREN | WS_GROUP |
+                    WS_TABSTOP,0,0,281,181
+    CONTROL         "",IDC_STATIC,"Static",SS_ETCHEDHORZ,0,181,281,1
+    PUSHBUTTON      "< &Back",IDC_BACK,143,190,40,13
+END
+
+IDD_PAGE1 DIALOG DISCARDABLE  0, 0, 290, 195
+STYLE DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "Welcome to the Sample Wizard",IDC_PAGE1_TITLE,95,10,195,
+                    24
+    LTEXT           "This wizard shows how you can use SftTabs/DLL to create Wizard dialogs.\n\nTo continue click Next.",
+                    IDC_STATIC,95,48,166,47
+    CONTROL         136,IDC_PAGE1_ICON,"Static",SS_BITMAP,45,9,31,31
+    CONTROL         "",IDC_PAGE1_LEFT,"Static",SS_BLACKFRAME | NOT
+                    WS_VISIBLE | WS_DISABLED,0,0,86,194
+END
+
+IDD_PAGE2 DIALOG DISCARDABLE  0, 0, 272, 212
+STYLE DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "First Interior Page",IDC_PAGE2_HEADER_TITLE_TEXT,13,4,
+                    124,9
+    LTEXT           "This is a standard interior page.",
+                    IDC_PAGE2_HEADER_SUBTITLE_TEXT,23,14,130,13
+    CONTROL         136,IDC_PAGE2_ICON,"Static",SS_BITMAP | SS_CENTERIMAGE,
+                    233,1,31,31
+    CONTROL         "",IDC_PAGE2_SEPARATOR,"Static",SS_ETCHEDHORZ,1,34,271,1
+    LTEXT           "SftTabs/DLL allows you to create standard Wizard dialogs.\n\nUnlike other solutions, it does not force you to use a predetermined look.  Each page can be organized independently if desired.  ",
+                    IDC_STATIC,23,46,240,40
+    LTEXT           "Because all aspects are under your control, you can change the look.  You won't get stuck with a predefined scheme, which cannot be expanded.\n\nTo continue click Next.",
+                    IDC_STATIC,23,90,240,40
+END
+
+IDD_PAGE3 DIALOG DISCARDABLE  0, 0, 272, 212
+STYLE DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "Second Interior Page",IDC_PAGE3_HEADER_TITLE_TEXT,13,4,
+                    124,9
+    LTEXT           "This is a non-standard interior page.",
+                    IDC_PAGE3_HEADER_SUBTITLE_TEXT,23,14,124,13
+    CONTROL         136,IDC_PAGE3_ICON,"Static",SS_BITMAP | SS_CENTERIMAGE,
+                    151,19,31,31
+    CONTROL         "",IDC_PAGE3_SEPARATOR,"Static",SS_ETCHEDHORZ,1,34,150,1
+    LTEXT           "Granted, you may not want to use this look, but it does show that you are not bound to a specific look.",
+                    IDC_STATIC,23,69,240,27
+    LTEXT           "To continue click Next.",IDC_STATIC,23,114,240,40
+END
+
+IDD_PAGE4 DIALOG DISCARDABLE  0, 0, 272, 212
+STYLE DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "Third Interior Page",IDC_PAGE4_HEADER_TITLE_TEXT,13,4,
+                    124,9
+    LTEXT           "This is a standard interior page with check box controls.",
+                    IDC_PAGE4_HEADER_SUBTITLE_TEXT,23,14,184,13
+    CONTROL         136,IDC_PAGE4_ICON,"Static",SS_BITMAP | SS_CENTERIMAGE,
+                    233,1,31,31
+    CONTROL         "",IDC_PAGE4_SEPARATOR,"Static",SS_ETCHEDHORZ,1,34,271,1
+    LTEXT           "You can easily control the Next and Back buttons.",
+                    IDC_STATIC,23,46,240,15
+    CONTROL         "Enable Next Button",IDC_PAGE4_CHECKNEXT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,42,60,93,10
+    CONTROL         "Enable Back Button",IDC_PAGE4_CHECKBACK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,42,74,93,10
+    LTEXT           "To continue, enable the above check boxes, then click Next.",
+                    IDC_STATIC,23,91,240,15
+    PUSHBUTTON      "Start",IDC_PAGE4_STARTOVER,42,117,32,13
+    LTEXT           "Click here to start all over.",IDC_STATIC,79,120,141,11
+    PUSHBUTTON      "End",IDC_PAGE4_END,42,137,32,13
+    LTEXT           "Click here to go to the last page.",IDC_STATIC,79,139,
+                    141,11
+END
+
+IDD_PAGE5 DIALOG DISCARDABLE  0, 0, 290, 195
+STYLE DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "Completing the Sample Wizard",IDC_PAGE5_TITLE,95,10,195,
+                    24
+    LTEXT           "You have successfully completed the Sample Wizard.\n\nTo close this wizard, click Finish.",
+                    IDC_STATIC,95,48,166,47
+    CONTROL         136,IDC_PAGE5_ICON,"Static",SS_BITMAP,45,9,31,31
+    CONTROL         "",IDC_PAGE5_LEFT,"Static",SS_BLACKFRAME | NOT
+                    WS_VISIBLE | WS_DISABLED,0,0,86,194
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE
+BEGIN
+    IDD_WIZARD_DIALOG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 203
+    END
+
+    IDD_PAGE1, DIALOG
+    BEGIN
+        RIGHTMARGIN, 283
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 188
+    END
+
+    IDD_PAGE2, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 265
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 205
+    END
+
+    IDD_PAGE3, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 265
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 205
+    END
+
+    IDD_PAGE4, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 265
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 205
+    END
+
+    IDD_PAGE5, DIALOG
+    BEGIN
+        RIGHTMARGIN, 283
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 188
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_ICON                BITMAP  DISCARDABLE     "res\\icon16.bmp"
+IDB_PICTURE_WELCOME     BITMAP  DISCARDABLE     "res\\leftedge16.bmp"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "afxres.rc"         // Standard components
+#endif
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

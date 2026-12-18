@@ -1,0 +1,55 @@
+[SFTTABS_CONTROL]
+SFTTABS=V6.5
+nTabs=3
+cxSample=324
+cySample=169
+style=21
+fWin16=0
+fToolTips=1
+buttonStyle=7
+fFlyby=1
+strOutside=""
+strInside=""
+fAllowThemes=1
+fSendWMCLOSE=1
+szLeftToolTip=Scroll Left/Up
+szRightToolTip=Scroll Right/Down
+szCloseToolTip=Close
+szMinimizeToolTip=Minimize
+szRestoreToolTip=Restore
+fEllipse=1
+fUseClientAreaColor=1
+lfFaceName="MS Shell Dlg"
+lfHeight=-10
+fBoldFont=1
+
+[Tab0]
+Label="&GDI+ Images"
+location=7
+type=2
+Bitmap=1
+TabPicture=7
+
+[Tab1]
+Label="Other &Images"
+type=1
+location=7
+TabPicture=3
+
+[Tab2]
+Label="Other Tab &Styles"
+
+[Tab3]
+Label="Other Tab Styles"
+
+[Tab4]
+Label="F&ifth"
+colorFg=8388608
+colorFgSel=8388608
+Tip="A page that has not yet been implemented"
+
+[Tab5]
+Label="Si&xth"
+colorFg=128
+colorFgSel=128
+Tip="A page with nested tab controls and pages"

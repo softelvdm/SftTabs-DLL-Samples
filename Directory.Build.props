@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftTabsDLLDir Condition="'$(SftTabsDLLDir)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftTabs DLL 7.0</SftTabsDLLDir>
+  </PropertyGroup>
+</Project>

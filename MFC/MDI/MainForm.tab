@@ -1,0 +1,37 @@
+[SFTTABS_CONTROL]
+SFTTABS=V7.0
+nTabs=4
+style=21
+leftMargin=2
+fToolTips=1
+buttonStyle=5
+fEllipse=1
+fFlyby=1
+fUseClientAreaColor=1
+fButtonFullSize=1
+fWin16=0
+fTabbedDialog=0
+TabsC="m_MainTab"
+TabsCPP="m_MainTab"
+TabsID="IDC_MAINTAB"
+SheetClass="CSampleView"
+SheetBaseClass="CFormView"
+PageClass="CTabEdit"
+PageBaseClass="CEditView"
+cxSample=168
+cySample=126
+strOutside=""
+strInside=""
+fAllowThemes=1
+[Tab0]
+Label="&1 Text"
+Tip="Displays the currently opened file"
+[Tab1]
+Label="&2 Statistics"
+Tip="Shows file information"
+[Tab2]
+Label="&3 Attributes"
+Tip="Changes font and printer margin information"
+[Tab3]
+Label="S&oftel vdm, Inc."
+Tip="Company logo"

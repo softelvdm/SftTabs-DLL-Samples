@@ -1,0 +1,156 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+#include "SftTb.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "#include ""SftTb.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.rc""  \t// Standard components\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+IDR_MAINFRAME           ICON                    "Res\\app.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MAIN DIALOGEX 0, 0, 380, 238
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "SftTabs/DLL - Settings"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_TAB,"SftTabsControl70",WS_TABSTOP | WS_GROUP | WS_CLIPSIBLINGS,7,7,366,203
+    DEFPUSHBUTTON   "OK",IDOK,215,217,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,269,217,50,14
+    PUSHBUTTON      "&Apply",IDC_APPLY,323,217,50,14,WS_DISABLED
+END
+
+IDD_GENERAL DIALOGEX 0, 0, 270, 195
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "Your na&me:",IDC_STATIC,12,14,70,8
+    EDITTEXT        IDC_NAME,84,12,170,13,ES_AUTOHSCROLL
+    LTEXT           "&E-mail address:",IDC_STATIC,12,32,70,8
+    EDITTEXT        IDC_EMAIL,84,30,170,13,ES_AUTOHSCROLL
+    LTEXT           "&Language:",IDC_STATIC,12,50,70,8
+    COMBOBOX        IDC_LANGUAGE,84,48,110,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Start &with Windows",IDC_START,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,84,70,170,10
+    CONTROL         "Check for &updates every day",IDC_UPDATES,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,84,84,170,10
+END
+
+IDD_NOTIFICATIONS DIALOGEX 0, 0, 270, 195
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "Show a &banner for new messages",IDC_BANNER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,12,14,240,10
+    CONTROL         "&Play a sound",IDC_SOUND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,12,28,240,10
+    LTEXT           "&Tone:",IDC_STATIC,24,44,58,8
+    COMBOBOX        IDC_TONE,84,42,110,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "&Remind me after:",IDC_STATIC,12,64,70,8
+    EDITTEXT        IDC_REMINDER,84,62,40,13,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "minutes (1 to 120)",IDC_STATIC,130,64,120,8
+END
+
+IDD_ACCOUNTS DIALOGEX 0, 0, 270, 195
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "The servers this account uses:",IDC_STATIC,12,12,240,8
+    CONTROL         "",IDC_ACCOUNTTAB,"SftTabsControl70",WS_TABSTOP | WS_GROUP | WS_CLIPSIBLINGS,12,26,242,120
+END
+
+IDD_STORAGE DIALOGEX 0, 0, 270, 195
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "&Keep messages for:",IDC_STATIC,12,14,70,8
+    EDITTEXT        IDC_KEEP,84,12,40,13,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "days (1 to 3650)",IDC_STATIC,130,14,120,8
+    LTEXT           "Use at &most:",IDC_STATIC,12,32,70,8
+    EDITTEXT        IDC_CACHE,84,30,40,13,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "MB on this computer (50 to 20000)",IDC_STATIC,130,32,130,8
+    CONTROL         "Compress &files attached to old messages",IDC_COMPRESS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,12,52,240,10
+END
+
+IDD_INCOMING DIALOGEX 0, 0, 230, 90
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "Ser&ver:",IDC_STATIC,10,14,56,8
+    EDITTEXT        IDC_INSERVER,68,12,150,13,ES_AUTOHSCROLL
+    LTEXT           "Po&rt:",IDC_STATIC,10,32,56,8
+    EDITTEXT        IDC_INPORT,68,30,40,13,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "&Encryption:",IDC_STATIC,10,50,56,8
+    COMBOBOX        IDC_INSECURITY,68,48,110,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_OUTGOING DIALOGEX 0, 0, 230, 90
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "Ser&ver:",IDC_STATIC,10,14,56,8
+    EDITTEXT        IDC_OUTSERVER,68,12,150,13,ES_AUTOHSCROLL
+    LTEXT           "Po&rt:",IDC_STATIC,10,32,56,8
+    EDITTEXT        IDC_OUTPORT,68,30,40,13,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "&Encryption:",IDC_STATIC,10,50,56,8
+    COMBOBOX        IDC_OUTSECURITY,68,48,110,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Sign in be&fore sending",IDC_OUTSIGNIN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,68,68,150,10
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "afxres.rc"  	// Standard components
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED

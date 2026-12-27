@@ -1,0 +1,132 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.rc""  \t// Standard components\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+IDR_MAINFRAME           ICON                    "Res\\app.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menus, Accelerators and Strings
+//
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...\tCtrl+Shift+S",   ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "&Close Tab\tCtrl+W",          ID_FILE_CLOSE
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+        MENUITEM SEPARATOR
+        MENUITEM "Select &All\tCtrl+A",         ID_EDIT_SELECT_ALL
+    END
+    POPUP "&Tabs"
+    BEGIN
+        MENUITEM "&Next Tab\tCtrl+Tab",         ID_NEXTTAB
+        MENUITEM "&Previous Tab\tCtrl+Shift+Tab", ID_PREVIOUSTAB
+        MENUITEM "&Select the Tabs\tF6",        ID_SELECTTABS
+        MENUITEM SEPARATOR
+        MENUITEM "Move &Left\tCtrl+Shift+Page Up", ID_MOVELEFT
+        MENUITEM "Move &Right\tCtrl+Shift+Page Down", ID_MOVERIGHT
+    END
+END
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE_AS,        VIRTKEY, CONTROL, SHIFT
+    "W",            ID_FILE_CLOSE,          VIRTKEY, CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL
+    "A",            ID_EDIT_SELECT_ALL,     VIRTKEY, CONTROL
+    VK_TAB,         ID_NEXTTAB,             VIRTKEY, CONTROL
+    VK_TAB,         ID_PREVIOUSTAB,         VIRTKEY, CONTROL, SHIFT
+    VK_F6,          ID_SELECTTABS,          VIRTKEY
+    VK_PRIOR,       ID_MOVELEFT,            VIRTKEY, CONTROL, SHIFT
+    VK_NEXT,        ID_MOVERIGHT,           VIRTKEY, CONTROL, SHIFT
+END
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME           "SftTabs/DLL - Text Editor\nUntitled \nText\nText Files (*.txt)\n.txt\n\n"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "SftTabs/DLL - Text Editor"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "afxres.rc"  	// Standard components
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED

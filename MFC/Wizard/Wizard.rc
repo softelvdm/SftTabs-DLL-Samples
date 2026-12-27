@@ -1,0 +1,147 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+#include "SftTb.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "#include ""SftTb.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.rc""  \t// Standard components\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+IDR_MAINFRAME           ICON                    "Res\\app.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MAIN DIALOGEX 0, 0, 370, 220
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "SftTabs/DLL - Backup Wizard"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "",IDC_STEP1,12,14,86,10
+    LTEXT           "",IDC_STEP2,12,30,86,10
+    LTEXT           "",IDC_STEP3,12,46,86,10
+    LTEXT           "",IDC_STEP4,12,62,86,10
+    LTEXT           "",IDC_STEP5,12,78,86,10
+    LTEXT           "",IDC_TITLE,110,12,250,14
+    CONTROL         "",IDC_TAB,"SftTabsControl70",WS_GROUP | WS_CLIPSIBLINGS,103,30,260,156
+    CONTROL         "",IDC_STATIC,"Static",SS_ETCHEDHORZ,7,191,356,1
+    PUSHBUTTON      "< &Back",IDC_BACK,205,199,50,14,WS_GROUP
+    DEFPUSHBUTTON   "&Next >",IDC_NEXT,256,199,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,313,199,50,14
+END
+
+IDD_NAME DIALOGEX 0, 0, 260, 156
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "This wizard sets up a backup of your files. You can change every setting later.",IDC_STATIC,7,7,246,18
+    LTEXT           "N&ame of the backup:",IDC_STATIC,7,34,246,8
+    EDITTEXT        IDC_NAME,7,45,180,13,ES_AUTOHSCROLL
+END
+
+IDD_FILES DIALOGEX 0, 0, 260, 156
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "Select the folders to back up. All folders in them are included.",IDC_STATIC,7,7,246,18
+    CONTROL         "&Documents (4.2 GB)",IDC_FOLDER1,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,32,200,10
+    CONTROL         "&Pictures (18.6 GB)",IDC_FOLDER2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,46,200,10
+    CONTROL         "&Music (7.9 GB)",IDC_FOLDER3,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,60,200,10
+    CONTROL         "De&sktop (0.3 GB)",IDC_FOLDER4,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,74,200,10
+    LTEXT           "",IDC_TOTAL,7,94,246,8
+END
+
+IDD_DESTINATION DIALOGEX 0, 0, 260, 156
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "An &external drive",IDC_DRIVE,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,7,9,200,10
+    CONTROL         "A folder on the net&work",IDC_NETWORK,"Button",BS_AUTORADIOBUTTON,7,23,200,10
+    LTEXT           "&Folder:",IDC_STATIC,7,42,246,8,WS_GROUP
+    EDITTEXT        IDC_FOLDER,7,53,180,13,ES_AUTOHSCROLL
+    CONTROL         "&Repeat this backup automatically",IDC_REPEAT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,80,200,10
+    LTEXT           "The Schedule step is skipped when this isn't checked.",IDC_STATIC,19,92,220,8
+END
+
+IDD_SCHEDULE DIALOGEX 0, 0, 260, 156
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "Back &up:",IDC_STATIC,7,10,50,8
+    COMBOBOX        IDC_FREQUENCY,60,8,110,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "A&t:",IDC_STATIC,7,28,50,8
+    COMBOBOX        IDC_TIME,60,26,110,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "&Keep the last ten backups only",IDC_KEEP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,48,200,10
+END
+
+IDD_SUMMARY DIALOGEX 0, 0, 260, 156
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "Click Finish to create this backup, or Back to change a setting.",IDC_STATIC,7,7,246,18
+    LTEXT           "",IDC_SUMMARY,7,32,246,80,SS_NOPREFIX
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "SftTabs/DLL - Backup Wizard"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "afxres.rc"  	// Standard components
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED

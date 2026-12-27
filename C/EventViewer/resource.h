@@ -1,0 +1,12 @@
+#define IDI_APP                         1
+#define IDD_MAIN                        101
+#define IDD_PAGE                        102
+#define IDC_TAB                         1001
+#define IDC_EVENTS                      1002
+#define IDC_CLEAR                       1003
+#define IDC_MOUSEMOVE                   1004
+#define IDC_HELPTEXT                    1005
+#define IDC_RESTORE                     1006
+#define IDC_PAGETEXT                    1010
+#define IDC_COMPLETE                    1011
+#define IDC_STATIC                      -1

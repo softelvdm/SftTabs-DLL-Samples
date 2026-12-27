@@ -22,14 +22,14 @@ C and C++/MFC sample projects for **SftTabs/DLL 7.0**, a Win32 tab control with 
 
 | Sample | C | MFC | Shows |
 | --- | --- | --- | --- |
-| Dialog | [C/Dialog](C/Dialog) | [MFC/Dialog](MFC/Dialog) | A tabbed dialog with nested tabs, graphics and transition effects |
-| Features 1 | — | [MFC/Features 1](MFC/Features%201) | A background bitmap outside the tab control and owner-drawn tabs |
-| Images | [C/Images](C/Images) | [MFC/Images](MFC/Images) | GDI+ images, bitmaps, icons, check boxes and image handling |
-| MDI | — | [MFC/MDI](MFC/MDI) | An MDI application with a tab control that selects the active document |
-| SDI | — | [MFC/SDI](MFC/SDI) | An SDI application with a tab control on its document view |
-| Window | [C/Window](C/Window) | — | A tabbed window |
-| Wizard 1 | — | [MFC/Wizard 1](MFC/Wizard%201) | A tabbed dialog with a wizard-style tab control |
-| Wizard 2 | — | [MFC/Wizard 2](MFC/Wizard%202) | Another tabbed dialog with a wizard-style tab control |
+| DemoSample | [C/DemoSample](C/DemoSample) | [MFC/DemoSample](MFC/DemoSample) | A tab control with text, pictures and colors on its tabs, with options for its style, rows, pictures, buttons, dark mode and high contrast |
+| EventViewer | [C/EventViewer](C/EventViewer) | [MFC/EventViewer](MFC/EventViewer) | The notifications of a tab control and their data, with drag and drop, close buttons, a disabled tab and a page that refuses to be left |
+| Settings | [C/Settings](C/Settings) | [MFC/Settings](MFC/Settings) | A tabbed dialog that checks what was entered, with an Apply button and a second tab control on one of its pages |
+| TextEditor | [C/TextEditor](C/TextEditor) | [MFC/TextEditor](MFC/TextEditor) | A tab for each open document, with close buttons, tooltips and reordering; the C sample drags tabs from window to window, the MFC sample is an MDI application |
+| Wizard | — | [MFC/Wizard](MFC/Wizard) | A wizard with Back, Next and Finish buttons, a list of the steps and a page that can be skipped |
+| ServerMonitor | — | [MFC/ServerMonitor](MFC/ServerMonitor) | Owner-drawn tabs on the left side of an MFC view, with windows as pages and values that change all the time |
+
+All samples follow the Windows dark mode and high contrast settings and the scaling of the monitor they are on, and all of them can be used with the keyboard alone.
 
 The documentation's [Samples](https://softelvdm.com/Documentation/SftTabs%20DLL%207%200/Topic/g_samples) topic has a page for each sample.
 

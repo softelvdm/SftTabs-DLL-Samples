@@ -25,7 +25,7 @@ C and C++/MFC sample projects for **SftTabs/DLL 7.0**, a Win32 tab control with 
 | DemoSample | [C/DemoSample](C/DemoSample) | [MFC/DemoSample](MFC/DemoSample) | A tab control with text, pictures and colors on its tabs, with options for its style, rows, pictures, buttons, dark mode and high contrast |
 | EventViewer | [C/EventViewer](C/EventViewer) | [MFC/EventViewer](MFC/EventViewer) | The notifications of a tab control and their data, with drag and drop, close buttons, a disabled tab and a page that refuses to be left |
 | Settings | [C/Settings](C/Settings) | [MFC/Settings](MFC/Settings) | A tabbed dialog that checks what was entered, with an Apply button and a second tab control on one of its pages |
-| TextEditor | [C/TextEditor](C/TextEditor) | [MFC/TextEditor](MFC/TextEditor) | A tab for each open document, with close buttons, tooltips and reordering; the C sample drags tabs from window to window, the MFC sample is an MDI application |
+| TextEditor | [C/TextEditor](C/TextEditor) | [MFC/TextEditor](MFC/TextEditor) | A tab for each open document, with close buttons, tooltips and reordering. The C sample drags tabs from window to window, the MFC sample is an MDI application |
 | Wizard | — | [MFC/Wizard](MFC/Wizard) | A wizard with Back, Next and Finish buttons, a list of the steps and a page that can be skipped |
 | ServerMonitor | — | [MFC/ServerMonitor](MFC/ServerMonitor) | Owner-drawn tabs on the left side of an MFC view, with windows as pages and values that change all the time |
 
@@ -35,7 +35,7 @@ The documentation's [Samples](https://softelvdm.com/Documentation/SftTabs%20DLL%
 
 ## Building the samples
 
-1. Install SftTabs/DLL from the [product page](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20DLL%207%200?ProductId=3126); the free trial works. Setup installs the product in `C:\Program Files (x86)\Softelvdm\SftTabs DLL 7.0`, where the sample projects find its `Include` and `Lib` folders, and installs the DLLs in the Windows system folder, so the samples run as built.
+1. Install SftTabs/DLL from the [product page](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20DLL%207%200?ProductId=3126). The free trial works. Setup installs the product in `C:\Program Files (x86)\Softelvdm\SftTabs DLL 7.0`, where the sample projects find its `Include` and `Lib` folders, and installs the DLLs in the Windows system folder, so the samples run as built.
 2. Open a sample's `.sln` file in Visual Studio 2022 or later and run it. Each project builds 32-bit (Win32) and 64-bit (x64) applications.
 
 If the product is installed in another folder, set the `SftTabsDLLDir` environment variable to that folder, or change the default in `Directory.Build.props`.
